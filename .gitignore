@@ -1,0 +1,4 @@
+cse106_project
+*.exe
+*.o
+.DS_Store
