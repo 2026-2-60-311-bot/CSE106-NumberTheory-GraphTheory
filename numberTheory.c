@@ -9,7 +9,7 @@ long long GCD(long long a, long long b)
         return -1;
     }
 
-    /* Euclidean algorithm: gcd(a, b) = gcd(b, a % b) */
+
     while (b != 0) {
         long long remainder = a % b;
         a = b;
@@ -26,7 +26,7 @@ bool isPrime(long long n)
     if (n % 2 == 0) {
         return n == 2;
     }
-    /* Only odd divisors up to the square root are needed. */
+    
     for (long long divisor = 3; divisor <= n / divisor; divisor += 2) {
         if (n % divisor == 0) {
             return false;
@@ -64,8 +64,7 @@ long long nCr(int n, int r)
         r = n - r;
     }
 
-    /* After step i, result equals C(n-r+i, i), so division is exact. */
-    long long result = 1;
+
     for (int i = 1; i <= r; ++i) {
         result = result * (n - r + i) / i;
     }
