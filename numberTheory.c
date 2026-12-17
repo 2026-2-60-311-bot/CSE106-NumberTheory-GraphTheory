@@ -64,7 +64,8 @@ long long nCr(int n, int r)
         r = n - r;
     }
 
-
+long long result = 1;
+    
     for (int i = 1; i <= r; ++i) {
         result = result * (n - r + i) / i;
     }
