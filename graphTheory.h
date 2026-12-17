@@ -1,22 +1,34 @@
-#ifndef GRAPH_THEORY_H
-#define GRAPH_THEORY_H
+#ifndef NUMBER_THEORY_H
+#define NUMBER_THEORY_H
 
-/* Creates E distinct random undirected edges among N nodes.
-   Parameters: 1<=N<=100; 0<=E<=N(N-1)/2.
-   Returns: heap-allocated E-by-2 int array, or NULL on invalid input/allocation failure.
-   Free each row and then the outer pointer when finished. */
-int **createGraph(int N, int E);
+#include <stdbool.h>
 
-/* Creates an N-by-N random adjacency matrix.
-   Directed must be 0 (undirected) or 1 (directed).
-   Parameters: 1<=N<=100; E<=N(N-1)/2 if undirected, else E<=N(N-1).
-   Returns: heap-allocated matrix, or NULL on invalid input/allocation failure.
-   Free each row and then the outer pointer when finished. */
-int **createAdjacencyMatrix(int N, int E, int Directed);
+/*
+ * Finds the greatest common divisor of a and b using the Euclidean algorithm.
+ * Parameters: a, b (0 <= a, b <= 10^18).
+ * Returns: the GCD; GCD(0, 0) returns 0, and -1 for out-of-range input.
+ */
+long long GCD(long long a, long long b);
 
-/* Prints node degrees from an N-by-N adjacency matrix.
-   Directed=0 prints degree; Directed=1 prints in-degree and out-degree.
-   Invalid arguments/matrix values produce an error message. */
-void printDegree(int N, int **adjMatrix, int Directed);
+/*
+ * Checks whether n is a prime number.
+ * Parameter: n (0 <= n <= 10^12).
+ * Returns: true if n is prime; false if n < 2 or n is above the limit.
+ */
+bool isPrime(long long n);
+
+/*
+ * Calculates the number of permutations of r items selected from n.
+ * Parameters: n, r (0 <= r <= n <= 20).
+ * Returns: nPr; 0 if r > n; -1 for negative input or n > 20.
+ */
+long long nPr(int n, int r);
+
+/*
+ * Calculates the number of combinations of r items selected from n.
+ * Parameters: n, r (0 <= r <= n <= 60).
+ * Returns: nCr; 0 if r > n; -1 for negative input or n > 60.
+ */
+long long nCr(int n, int r);
 
 #endif
