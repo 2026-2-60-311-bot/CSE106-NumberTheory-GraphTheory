@@ -1,34 +1,29 @@
-#ifndef NUMBER_THEORY_H
-#define NUMBER_THEORY_H
 
-#include <stdbool.h>
-
-/*
- * Finds the greatest common divisor of a and b using the Euclidean algorithm.
- * Parameters: a, b (0 <= a, b <= 10^18).
- * Returns: the GCD; GCD(0, 0) returns 0, and -1 for out-of-range input.
- */
-long long GCD(long long a, long long b);
+#ifndef GRAPH_THEORY_H
+#define GRAPH_THEORY_H
 
 /*
- * Checks whether n is a prime number.
- * Parameter: n (0 <= n <= 10^12).
- * Returns: true if n is prime; false if n < 2 or n is above the limit.
+ * Creates a random undirected graph as an edge list.
+ * Parameters: N = number of vertices, E = number of edges.
+ * Returns: pointer to edge list, or NULL on invalid input/allocation failure.
+ * Limits: 1 <= N <= 100, 0 <= E <= N(N-1)/2.
  */
-bool isPrime(long long n);
+int **createGraph(int N, int E);
 
 /*
- * Calculates the number of permutations of r items selected from n.
- * Parameters: n, r (0 <= r <= n <= 20).
- * Returns: nPr; 0 if r > n; -1 for negative input or n > 20.
+ * Creates a random adjacency matrix.
+ * Parameters: N = vertices, E = edges, Directed = 0 (undirected) or 1 (directed).
+ * Returns: pointer to adjacency matrix, or NULL on invalid input/allocation failure.
+ * Limits: 1 <= N <= 100.
  */
-long long nPr(int n, int r);
+int **createAdjacencyMatrix(int N, int E, int Directed);
 
 /*
- * Calculates the number of combinations of r items selected from n.
- * Parameters: n, r (0 <= r <= n <= 60).
- * Returns: nCr; 0 if r > n; -1 for negative input or n > 60.
+ * Prints the degree information of each vertex.
+ * Parameters: N = number of vertices, adjMatrix = adjacency matrix,
+ * Directed = 0 (undirected) or 1 (directed).
+ * Returns: nothing (void).
  */
-long long nCr(int n, int r);
+void printDegree(int N, int **adjMatrix, int Directed);
 
 #endif
