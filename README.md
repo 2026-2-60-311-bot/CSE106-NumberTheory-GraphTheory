@@ -13,7 +13,6 @@ Two small C libraries written with the C standard library only, plus a test prog
 ## Repository layout
 
 ```
-.
 ├── numberTheory.h
 ├── numberTheory.c
 ├── graphTheory.h
