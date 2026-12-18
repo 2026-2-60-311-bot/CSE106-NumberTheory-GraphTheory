@@ -14,12 +14,25 @@ Two small C libraries written with the C standard library only, plus a test prog
 
 ```
 .
-├── numberTheory.h / numberTheory.c
-├── graphTheory.h  / graphTheory.c
-├── main.c              test program
-├── test_output.txt     output of one test run
-├── docs/               project report and user manual (PDF)
-└── screenshots/        source and output images used in the report
+├── numberTheory.h
+├── numberTheory.c
+├── graphTheory.h
+├── graphTheory.c
+├── main.c
+├── test_output.txt
+├── README.md
+├── docs/
+│   ├── Report.pdf
+│   └── UserManual.pdf
+└── screenshots/
+    ├── fig1_gcd.png
+    ├── fig2_isprime.png
+    ├── fig3_npr.png
+    ├── fig4_ncr.png
+    ├── fig5_creategraph.png
+    ├── fig6_undirected.png
+    ├── fig7_directed.png
+    └── fig8_invalid.png
 ```
 
 ## Compile and run
